@@ -26,7 +26,7 @@ public class PositionSelectedObjects : ScriptableWizard {
     }
 
     void OnEnable() {
-        ObjectsToPosition = Selection.GetTransforms(SelectionMode.TopLevel | SelectionMode.OnlyUserModifiable).OrderBy(obj => obj.GetSiblingIndex()).ToArray();
+        ObjectsToPosition = Selection.GetTransforms(SelectionMode.TopLevel | SelectionMode.Editable).OrderBy(obj => obj.GetSiblingIndex()).ToArray();
         InitialPosition = ObjectsToPosition.Length > 0 ? ObjectsToPosition[0].localPosition : Vector3.zero;
         Undo.RecordObjects(ObjectsToPosition, "Position Selected Objects");
     }

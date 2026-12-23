@@ -40,7 +40,7 @@ public class ReplaceSelection : ScriptableWizard {
         Undo.RegisterSceneUndo("Replace Selection");
 
         Transform[] transforms = Selection.GetTransforms(
-            SelectionMode.TopLevel | SelectionMode.OnlyUserModifiable);
+            SelectionMode.TopLevel | SelectionMode.Editable);
 
         foreach (Transform t in transforms) {
             GameObject g;

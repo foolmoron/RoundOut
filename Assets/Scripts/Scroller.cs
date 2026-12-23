@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 using UnityEngine.UI;
 
@@ -11,6 +11,9 @@ public class Scroller : Manager<Scroller> {
 	float currentVelocity;
 	[Range(0, 0.025f)]
 	public float Lerp = 0.01f;
+	[UnityEngine.Serialization.FormerlySerializedAs("LerpBlah")]
+	[UnityEngine.Serialization.FormerlySerializedAs("LerpTest")]
+	public float LerpTest12 = 5f;
 
 	public GameObject[] EnableOnScroll;
 

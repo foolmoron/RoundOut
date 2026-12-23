@@ -94,9 +94,9 @@ public class Navigator : Manager<Navigator> {
 					mousePos = mousePos.withY(Mathf.Max(mousePos.y, Camera.main.transform.position.y - 3.6f));
                 }
 				var vecToMouse = mousePos - rb.position;
-				rb.velocity = vecToMouse.normalized * Mathf.Min(SpeedToMouse, vecToMouse.magnitude / Time.deltaTime);
+				rb.linearVelocity = vecToMouse.normalized * Mathf.Min(SpeedToMouse, vecToMouse.magnitude / Time.deltaTime);
 			} else if (stunTime <= 0) {
-				rb.velocity = Vector2.zero;
+				rb.linearVelocity = Vector2.zero;
 			}
 		}
 		// add to trail
@@ -166,7 +166,7 @@ public class Navigator : Manager<Navigator> {
 		if (stunBlock) {
 			GeneratingLine = false;
 			stunTime = stunBlock.StunTime;
-			rb.velocity = Vector2.zero;
+			rb.linearVelocity = Vector2.zero;
 			var hit = collision.GetContact(0);
 			rb.AddForce(hit.normal * stunBlock.PushForce, ForceMode2D.Impulse);
 			// particles

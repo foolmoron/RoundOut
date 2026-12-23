@@ -1,0 +1,33 @@
+[2026-12-23T17:04:04.020Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 34028 --ipc-path Unity-Upm-34028 -l 2 --log-file C:\\Users\\foolm\\OneDrive\\Documents\\Projects\\RoundOut/Logs/upm.log
+[2026-12-23T17:04:04.077Z][INFO] IPC server started (IPC path=Unity-Upm-34028).
+[2026-12-23T17:04:04.077Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-34028.
+[2026-12-23T17:04:06.545Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:06.653Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-23T17:04:06.664Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:07.246Z][INFO] config:project:get-registries --> 200 (594 ms)
+[2026-12-23T17:04:07.973Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:07.974Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:07.979Z][INFO] project:list-packages --> 200 (1435 ms)
+[2026-12-23T17:04:07.982Z][INFO] project:list-packages --> 200 (1318 ms)
+[2026-12-23T17:04:12.166Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:12.199Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:12.433Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:12.474Z][INFO] project:list-packages --> 200 (309 ms)
+[2026-12-23T17:04:12.491Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:12.516Z][INFO] project:list-packages --> 200 (317 ms)
+[2026-12-23T17:04:12.737Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:12.900Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:12.922Z][INFO] project:list-packages --> 200 (185 ms)
+[2026-12-23T17:04:13.517Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-23T17:04:13.521Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-12-23T17:04:20.171Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-23T17:04:20.311Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: .signature file could not be located in the package, errorCode: ERR_LEGACY_SIGNATURE_FILE_NOT_FOUND
+[2026-12-23T17:04:20.339Z][INFO] project:list-packages --> 200 (168 ms)

@@ -1,0 +1,456 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.0f1 (88b47c5e7076) revision 8959100'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 31861 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-foolm" at "2026-12-23T17:04:13.7936724Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-23T17:04:13Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 38420, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              dfa170791570494aa5e05533136e1824
+  Correlation Id:          3b2f6dd1ec0604cfcdc278fd8b1350c2
+  External correlation Id: 8810975556643380906
+  Machine Id:              Gz+YwV/BLWY1XE2UdPSzhZp3taY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-foolm" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-foolm-notifications" at "2026-12-23T17:04:13.8741031Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/foolm/OneDrive/Documents/Projects/RoundOut
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+56672
+-parentPid
+34028
+-analyticsCloudUserId
+anonymous
+-analyticsLocalProjectId
+52b5b4905eb42a747a00562f2b8bd135
+-licensingIpc
+LicenseClient-foolm
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/foolm/OneDrive/Documents/Projects/RoundOut
+C:/Users/foolm/OneDrive/Documents/Projects/RoundOut
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [46636]  Target information:
+
+Player connection [46636]  * "[IP] 192.168.0.111 [Port] 0 [Flags] 2 [Guid] 2418254732 [EditorId] 2418254732 [Version] 1048832 [Id] WindowsEditor(7,fool2024) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [46636]  * "[IP] 172.29.112.1 [Port] 0 [Flags] 2 [Guid] 2418254732 [EditorId] 2418254732 [Version] 1048832 [Id] WindowsEditor(7,fool2024) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [46636]  * "[IP] 169.254.83.107 [Port] 0 [Flags] 2 [Guid] 2418254732 [EditorId] 2418254732 [Version] 1048832 [Id] WindowsEditor(7,fool2024) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [46636]  * "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 2418254732 [EditorId] 2418254732 [Version] 1048832 [Id] WindowsEditor(7,fool2024) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [46636] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [46636] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.5.0f1 (88b47c5e7076)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/foolm/OneDrive/Documents/Projects/RoundOut/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Ti (ID=0x2782)
+    Vendor:          NVIDIA
+    VRAM:            11994 MB
+    App VRAM Budget: 11226 MB
+    Driver:          32.0.16.2140
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56880
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476052587779-denys_unity390-UnityInduXXXX
+  Product: Unity Industry
+  Type: AssignedManual
+  Expiration: 2027-09-25T00:00:00Z
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.014182 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.499 seconds
+Domain Reload Profiling: 1447ms
+	BeginReloadAssembly (272ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (187ms)
+	LoadAllAssembliesAndSetupDomain (455ms)
+		LoadAssemblies (242ms)
+		AnalyzeDomain (297ms)
+			TypeCache.Refresh (295ms)
+				TypeCache.ScanAssembly (274ms)
+	FinalizeReload (502ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (129ms)
+			ProcessInitializeOnLoadMethodAttributes (151ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.654 seconds
+Domain Reload Profiling: 2258ms
+	BeginReloadAssembly (355ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (36ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (204ms)
+	LoadAllAssembliesAndSetupDomain (1008ms)
+		LoadAssemblies (788ms)
+		AnalyzeDomain (195ms)
+			TypeCache.Refresh (155ms)
+				TypeCache.ScanAssembly (134ms)
+			BuildScriptInfoCaches (34ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (656ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			BeforeProcessingInitializeOnLoad (136ms)
+			ProcessInitializeOnLoadAttributes (188ms)
+			ProcessInitializeOnLoadMethodAttributes (115ms)
+			AfterProcessingInitializeOnLoad (36ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 2128 unused Assets / (2.2 MB). Loaded Objects now: 2777.
+Memory consumption went from 209.9 MB to 207.6 MB.
+Total: 5.802300 ms (FindLiveObjects: 0.376500 ms CreateObjectMapping: 0.510400 ms MarkObjects: 4.105300 ms  DeleteObjects: 0.807900 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 12 unused Assets / (1.5 MB). Loaded Objects now: 2777.
+Memory consumption went from 207.5 MB to 206.1 MB.
+Total: 6.421900 ms (FindLiveObjects: 0.144000 ms CreateObjectMapping: 0.213700 ms MarkObjects: 5.540800 ms  DeleteObjects: 0.522600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:43.8994509Z
+  Time since last request: 439562.9174993999768 seconds.
+  importAddress: GUID: d0022f0eb21a4294a815e5f72de5489e - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0022f0eb21a4294a815e5f72de5489e - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0022f0eb21a4294a815e5f72de5489e' -> (Import Result ID: 'f7cf2fc652857ad6cdbf82df817e2b29') in 0.807 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd6e51b8c6f8f539ebe65fa5e93a9f52 DependenciesID=e918329b7f801b6d542c752bbf2dd94b StaticDependenciesID=adaf9def5a15aa7e1354a731e0c9af77 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:44.822851Z
+  Time since last request: 0.0121993 seconds.
+  importAddress: GUID: 3b51cb133d20e4ce597f5fc641cdb9fc - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-paused.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3b51cb133d20e4ce597f5fc641cdb9fc - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-paused.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3b51cb133d20e4ce597f5fc641cdb9fc' -> (Import Result ID: '6a6d4976125e55328a62d5e9424e674d') in 0.180 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afe4a4894d7890d7818b0336c1833114 DependenciesID=16dbdc1c2e8ff0bb202e2736c0d5060c StaticDependenciesID=33e38e05cb0e116de778d30b307bb7f3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.0050493Z
+  Time since last request: 0.001485 seconds.
+  importAddress: GUID: fa9beee58c1a9494ba0b182352337d7a - Path: Packages/com.bezi.sidekick/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fa9beee58c1a9494ba0b182352337d7a - Path: Packages/com.bezi.sidekick/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fa9beee58c1a9494ba0b182352337d7a' -> (Import Result ID: 'bae072dc5e4277e85472512e232cb656') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fd3e164a7b5f4612a280f28beabe1e3 DependenciesID=c5e6ef2c258be0a86c4ee33af1a377da StaticDependenciesID=8251a3fcf5237a4d2fa3c03bf35e3004 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.0142838Z
+  Time since last request: 0.0007401 seconds.
+  importAddress: GUID: c08764efadcac47cf9f7fc9f7e0c0d90 - Path: Packages/com.bezi.sidekick/Editor/Plugins/BeziSidekickInternal.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c08764efadcac47cf9f7fc9f7e0c0d90 - Path: Packages/com.bezi.sidekick/Editor/Plugins/BeziSidekickInternal.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c08764efadcac47cf9f7fc9f7e0c0d90' -> (Import Result ID: '68989bfad44a791accb40585a56d8345') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2808fb85c58183f12a7ce5e95b33ce86 DependenciesID=5f23591ce68dc6b5b82c605084dad73c StaticDependenciesID=c369d75667380eb89e506afd32bce21c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.0410647Z
+  Time since last request: 0.0005381 seconds.
+  importAddress: GUID: bd000203fd777c54e927ed0ff4122fa6 - Path: Packages/com.bezi.sidekick/Editor/Plugins - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bd000203fd777c54e927ed0ff4122fa6 - Path: Packages/com.bezi.sidekick/Editor/Plugins - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bd000203fd777c54e927ed0ff4122fa6' -> (Import Result ID: 'a5d75f62f9cf2bbfd4ca5d4d2a3f22d0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f61f24c783c708c33f0a27bbb74e2e6 DependenciesID=7b0ac471173cdd614c581c310b3f00f1 StaticDependenciesID=e6f15d3738e84dccabc57fcad5d4c36a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.0486688Z
+  Time since last request: 0.0006449 seconds.
+  importAddress: GUID: fd88b63fd25064da68bd40422e6be7b4 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-connecting.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fd88b63fd25064da68bd40422e6be7b4 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-connecting.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fd88b63fd25064da68bd40422e6be7b4' -> (Import Result ID: 'fb9ccd7b29355b02453a6bc448d11382') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=670f7fc217e04c812c8f73edbb60dcf5 DependenciesID=12c3e801952582efd8a3785441c72a68 StaticDependenciesID=570b569fbde3b10b0aec4ec5596103a8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.0782105Z
+  Time since last request: 0.0009194 seconds.
+  importAddress: GUID: 5158375bd617145448050205372e9925 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5158375bd617145448050205372e9925 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5158375bd617145448050205372e9925' -> (Import Result ID: '5e4af2e3f36c977556431de86afe187e') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7f7c06e80e7e86bdc060a890b35854a DependenciesID=f798a055be23d8a9b33fec7841ae7d8e StaticDependenciesID=b4a3840ac289eb2586aec9eae76b936b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1061721Z
+  Time since last request: 0.0009212 seconds.
+  importAddress: GUID: aee2530ed8477491b9b9ead3f0cda410 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aee2530ed8477491b9b9ead3f0cda410 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aee2530ed8477491b9b9ead3f0cda410' -> (Import Result ID: '6e6fabffb57bfd86e4b8720f62a549b6') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef90179fd9438a7ba047ca8d91ea3400 DependenciesID=457ea6dc08a4ed1bad2118e31706b327 StaticDependenciesID=30eb4690d9e35898673efb771df12e4a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1222932Z
+  Time since last request: 0.0022588 seconds.
+  importAddress: GUID: f5e7dc4996b7f4f1fb3cbd2f3313c757 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-connected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f5e7dc4996b7f4f1fb3cbd2f3313c757 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-connected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f5e7dc4996b7f4f1fb3cbd2f3313c757' -> (Import Result ID: '886deeec4b37850f7ea0b65d465a0603') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4f401d35275780bab675426f4906a49 DependenciesID=f844d1a0d6575c6fef8955e590266e8f StaticDependenciesID=05b1845ab8efa2059a7a7d383481effb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1472371Z
+  Time since last request: 0.000769 seconds.
+  importAddress: GUID: 7392c95bb628e4ee883df7e5a2bab101 - Path: Packages/com.bezi.sidekick/README.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7392c95bb628e4ee883df7e5a2bab101 - Path: Packages/com.bezi.sidekick/README.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7392c95bb628e4ee883df7e5a2bab101' -> (Import Result ID: '67f2f652a0b3d062e15dcfa18a91ff86') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4914f03ee83acb692e8b48efc9f13414 DependenciesID=ad4bb792fd10e62aad9bc4f3ae93beba StaticDependenciesID=29b5c6f0b0bcfc1d86618df8f99c6473 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1569626Z
+  Time since last request: 0.0004974 seconds.
+  importAddress: GUID: 500fa088aa9cc4995bf2e832f1b5798d - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-disconnected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 500fa088aa9cc4995bf2e832f1b5798d - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-disconnected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 500fa088aa9cc4995bf2e832f1b5798d' -> (Import Result ID: 'e1e24886b8e288ddbf53eb577e97ab93') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cde169c64e3d0e6044b1279bdd172bbf DependenciesID=94dfb7358b4609a49d9506e21b68a2cf StaticDependenciesID=bc31d9b9099ebb13bd1046c6da364db5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1758475Z
+  Time since last request: 0.0007318 seconds.
+  importAddress: GUID: cf481b2e8f4fb614d92616c21a249d4c - Path: Packages/com.bezi.sidekick/Editor/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cf481b2e8f4fb614d92616c21a249d4c - Path: Packages/com.bezi.sidekick/Editor/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cf481b2e8f4fb614d92616c21a249d4c' -> (Import Result ID: '37616f68477cba9cc962c9934c556231') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=761cb2661607ce1066fdb21a8e2a4f1f DependenciesID=1519004c861545ddd830ce860b2b712a StaticDependenciesID=48e0c67e0b59901da544fa0bbaa96f60 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.1826424Z
+  Time since last request: 0.0006518 seconds.
+  importAddress: GUID: a0546550f9c594246ba226e211664589 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-connected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a0546550f9c594246ba226e211664589 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-connected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a0546550f9c594246ba226e211664589' -> (Import Result ID: '2fd0d4aec4a79a228423bd7e1838c7cb') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca83f6c827befaf49847c264c3dac09d DependenciesID=0ce13a8a72983ec0bdc946d116e8c319 StaticDependenciesID=944d28eb8d63526b5b63e3ebeb65d222 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2002912Z
+  Time since last request: 0.000389 seconds.
+  importAddress: GUID: 70106c8c86fb348da8362e9056ec5eec - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-disconnected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70106c8c86fb348da8362e9056ec5eec - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark/bezi-disconnected.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70106c8c86fb348da8362e9056ec5eec' -> (Import Result ID: 'c9233d02782941744854fc748891695d') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0f94a56da8b257c51ed0b7f0c7157e88 DependenciesID=d2f1a8357d17799245458ebecb522219 StaticDependenciesID=6aeee84655cf9c2dc7cd077df51e8a7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2129721Z
+  Time since last request: 0.0005627 seconds.
+  importAddress: GUID: ab57709f3b0694ca7aea75bbab90de0e - Path: Packages/com.bezi.sidekick/Editor - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ab57709f3b0694ca7aea75bbab90de0e - Path: Packages/com.bezi.sidekick/Editor - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ab57709f3b0694ca7aea75bbab90de0e' -> (Import Result ID: '303f5de202104db71df6c74e40e047cd') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2df8a198493dea0baf568a9f4c7aa1f DependenciesID=7deb7b44d908989fba23f49219267011 StaticDependenciesID=6c2101cd1a304e97d95d7764c6b87350 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2199643Z
+  Time since last request: 0.0005381 seconds.
+  importAddress: GUID: 0c04e4088b00a445689e21769a00bf2f - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0c04e4088b00a445689e21769a00bf2f - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Dark - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0c04e4088b00a445689e21769a00bf2f' -> (Import Result ID: '6b61192cf2116014e1088447996c0d83') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0a8c8dc038b69ca2d020048833f3ea8 DependenciesID=93cfd24189f2f6738158fb53f45c33cf StaticDependenciesID=869881c235a84a0d224f774de8a41df7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.227684Z
+  Time since last request: 0.0009864 seconds.
+  importAddress: GUID: 76d7adbaf25e2439a8f5a433c7f1a3af - Path: Packages/com.bezi.sidekick/Editor/Bezi.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 76d7adbaf25e2439a8f5a433c7f1a3af - Path: Packages/com.bezi.sidekick/Editor/Bezi.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 76d7adbaf25e2439a8f5a433c7f1a3af' -> (Import Result ID: 'dc1d597f4168ccd945b5d875d0e2c568') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c58dcee88d2aca530f711c9c6633e9ac DependenciesID=1633175f60ad9b9e9b6350f685336e1f StaticDependenciesID=0986c48040a72bf598f3a04a85b8c9d6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2392638Z
+  Time since last request: 0.0006834 seconds.
+  importAddress: GUID: f169b23d0c2247f2a9c81270740313c5 - Path: Packages/com.bezi.sidekick/Plugins/BeziSidekickUnity.Runtime.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f169b23d0c2247f2a9c81270740313c5 - Path: Packages/com.bezi.sidekick/Plugins/BeziSidekickUnity.Runtime.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f169b23d0c2247f2a9c81270740313c5' -> (Import Result ID: 'e81530c7871861d541b33229f8f9a122') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f18c8d71a8a40a987d2e445658d66e1b DependenciesID=1359a718d962f09fb29f3363925aa49e StaticDependenciesID=5d1561ee39ea42679d4855d3ea88bfa0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2485533Z
+  Time since last request: 0.0006985 seconds.
+  importAddress: GUID: 97e5f73384a44b65a938c447e6695d14 - Path: Packages/com.bezi.sidekick/Plugins/BeziSidekickUnity.RuntimeDebug.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 97e5f73384a44b65a938c447e6695d14 - Path: Packages/com.bezi.sidekick/Plugins/BeziSidekickUnity.RuntimeDebug.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 97e5f73384a44b65a938c447e6695d14' -> (Import Result ID: '29e7dad51daf9caf463b4b6704ccff3a') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c2d9caf15cf2433e46bc6a63319b85c DependenciesID=27e34781bb4b34aaaf22256db4454101 StaticDependenciesID=28fbbf8951c0886de375e4d12e21784e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2614609Z
+  Time since last request: 0.0011556 seconds.
+  importAddress: GUID: d86ebf738292f4b3ea752811986ae326 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-connecting.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d86ebf738292f4b3ea752811986ae326 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-connecting.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d86ebf738292f4b3ea752811986ae326' -> (Import Result ID: '4cb4ae7dd232d828962466a15cede5ef') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce166c2c040abb2dac469e4187d8c6b8 DependenciesID=17866942b9b7e3bf1fe2f8fb9feddc22 StaticDependenciesID=056dbb98c712a159c16bf700fa93bcf3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2755359Z
+  Time since last request: 0.0006503 seconds.
+  importAddress: GUID: 884f4495e7d64bf8ba15d6f9b9a68524 - Path: Packages/com.bezi.sidekick/Plugins - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 884f4495e7d64bf8ba15d6f9b9a68524 - Path: Packages/com.bezi.sidekick/Plugins - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 884f4495e7d64bf8ba15d6f9b9a68524' -> (Import Result ID: 'a2ebc970e7f6f72933e2731fa419945f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4964a8d177cdff4813e1d33f98c34f66 DependenciesID=0ed17944ef8c784a6d3c453fa30163f9 StaticDependenciesID=fbf625b9499fd7670eb34f3355a3e52a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.2817955Z
+  Time since last request: 0.0004398 seconds.
+  importAddress: GUID: 664fd9cfb43999d4bac66493d29a4822 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 664fd9cfb43999d4bac66493d29a4822 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 664fd9cfb43999d4bac66493d29a4822' -> (Import Result ID: 'ba9c789745ffaff6073a9f6e746768cd') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bc77fdc437c496bb52a7174542d7f19 DependenciesID=80e67219823edd147408019f20bcda74 StaticDependenciesID=8a44f88636320dbab25621fac2fc4b9d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.3007038Z
+  Time since last request: 0.000294 seconds.
+  importAddress: GUID: 634bb6e12edb749f9b79698db77d2bd3 - Path: Packages/com.bezi.sidekick/Editor/Bezi.Editor.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 634bb6e12edb749f9b79698db77d2bd3 - Path: Packages/com.bezi.sidekick/Editor/Bezi.Editor.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 634bb6e12edb749f9b79698db77d2bd3' -> (Import Result ID: '02216d56d3e11e1d0f77798ab01f4e35') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92a0ee5baaae3cd23c33a298c7775907 DependenciesID=8392522cef5b7640a7f316116df3b226 StaticDependenciesID=c7d3b1b93fdf2be4bbde7ebbc169be7b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-23T17:04:45.3088065Z
+  Time since last request: 0.000253 seconds.
+  importAddress: GUID: 41a5684395dbb47bcbc0893ff4d382a7 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-paused.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 41a5684395dbb47bcbc0893ff4d382a7 - Path: Packages/com.bezi.sidekick/Editor/Resources/Icons/Light/bezi-paused.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 41a5684395dbb47bcbc0893ff4d382a7' -> (Import Result ID: '1cd234f6846bc1159b14e3ca2e781e2b') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=882f217609a38852f136072787bf76b9 DependenciesID=e2b3d91b213d295ce3ba7efe3b2ab2e6 StaticDependenciesID=6aa57fdfe93c4de45f737287c9d6c592 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (1.5 MB). Loaded Objects now: 2779.
+Memory consumption went from 210.7 MB to 209.2 MB.
+Total: 5.944900 ms (FindLiveObjects: 0.171500 ms CreateObjectMapping: 0.227700 ms MarkObjects: 5.305900 ms  DeleteObjects: 0.239400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
